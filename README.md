@@ -3,13 +3,13 @@ A fun and interactive web program that fetches Pokémon details using the PokéA
 
 🚀 Features
 
--> Search any Pokémon by name or ID
--> Real-time data fetching from the PokéAPI
--> Displays Pokémon image
+-> Search any Pokémon by name or ID<br>
+-> Real-time data fetching from the PokéAPI<br>
+-> Displays Pokémon image<br>
 
 🛠️ Tech Stack
 
--> HTML5 – Structure
--> CSS3 – Styling & responsiveness
--> JavaScript (Fetch API) – API calls and DOM manipulation
--> PokéAPI – Data source
+-> HTML5 – Structure<br>
+-> CSS3 – Styling & responsiveness<br>
+-> JavaScript (Fetch API) – API calls and DOM manipulation<br>
+-> PokéAPI – Data source<br>
